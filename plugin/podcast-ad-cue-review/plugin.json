@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "podcast-ad-cue-review",
+  "version": "1.0.0",
+  "description": "Review podcast ad cues.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/podcast-ad-cue-review",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Podcast Ad Cue Review",
+        "shortDescription": "Review ad cues",
+        "longDescription": "Compare booked and observed podcast ad cues.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review these podcast ad cues.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
