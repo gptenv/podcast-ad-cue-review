@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/podcast-ad-cue-review",
+  "title": "Podcast Ad Cue Review",
+  "description": "Reconcile podcast ad cue bookings and observed placements.",
+  "version": "1.0.0",
+  "repository": {"url":"https://github.com/gptenv/podcast-ad-cue-review","source":"github"},
+  "remotes": [{"type":"streamable-http","url":"https://podcast-ad-cue-review.pages.dev/mcp"}]
+}
